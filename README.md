@@ -36,7 +36,7 @@ $$\theta^{\ast}_{\text{pranav}} = \arg\min_{\theta}\ \mathbb{E}_{x\sim\text{open
 | | project | pull request | status | opened |
 |:-:|:--|:--|:--|:--|
 | <img src="https://github.com/Apicurio.png?size=40" width="20" height="20" alt="Apicurio"> | [Apicurio/apicurio-registry](https://github.com/Apicurio/apicurio-registry) <sub>★ 965</sub> | [fix(rest): reject unsupported orderby values in contract search](https://github.com/Apicurio/apicurio-registry/pull/11527) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
-| <img src="https://github.com/Flagsmith.png?size=40" width="20" height="20" alt="Flagsmith"> | [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) <sub>★ 10.4k</sub> | [fix(Features): Allow partial updates of segment overrides via the feature states API](https://github.com/Flagsmith/flagsmith/pull/9123) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
+| <img src="https://github.com/Flagsmith.png?size=40" width="20" height="20" alt="Flagsmith"> | [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) <sub>★ 10.5k</sub> | [fix(Features): Allow partial updates of segment overrides via the feature states API](https://github.com/Flagsmith/flagsmith/pull/9123) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
 | <img src="https://github.com/kunaldevsahu.png?size=40" width="20" height="20" alt="kunaldevsahu"> | [kunaldevsahu/mips-single-cycle-processor](https://github.com/kunaldevsahu/mips-single-cycle-processor) <sub>★ 0</sub> | [Program counter, branch/jump logic, muxes and test programs](https://github.com/kunaldevsahu/mips-single-cycle-processor/pull/2) | 🟣&nbsp;merged | Nov 2026 |
 | <img src="https://github.com/crewAIInc.png?size=40" width="20" height="20" alt="crewAIInc"> | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) <sub>★ 61.3k</sub> | [fix(cli): read and write .env as UTF-8](https://github.com/crewAIInc/crewAI/pull/9445) | 🟣&nbsp;merged | Nov 2026 |
 | <img src="https://github.com/JdeRobot.png?size=40" width="20" height="20" alt="JdeRobot"> | [JdeRobot/RoboticsAcademy](https://github.com/JdeRobot/RoboticsAcademy) <sub>★ 521</sub> | [Show the real reason when an exercise can't be opened](https://github.com/JdeRobot/RoboticsAcademy/pull/4111) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
@@ -136,11 +136,11 @@ BPE, byte-level BPE and WordPiece written from scratch in pure Python with zero 
 <!--RECENT:START-->
 | repo | what | lang | pushed |
 |:--|:--|:--|:--|
-| [**flaglens**](https://github.com/Pranav-Singh-Devloper/flaglens) | See, test and trust self-hosted Flagsmith flags in VS Code: greys out code that can't r… | `TypeScript` | today |
-| [**task_manager**](https://github.com/Pranav-Singh-Devloper/task_manager) |  | `TypeScript` | 2 days ago |
-| [**arambh_clan_reveal_animations**](https://github.com/Pranav-Singh-Devloper/arambh_clan_reveal_animations) |  | `HTML` | 3 days ago |
+| [**flaglens**](https://github.com/Pranav-Singh-Devloper/flaglens) | See, test and trust self-hosted Flagsmith flags in VS Code: greys out code that can't r… | `TypeScript` | yesterday |
+| [**task_manager**](https://github.com/Pranav-Singh-Devloper/task_manager) |  | `TypeScript` | 3 days ago |
+| [**arambh_clan_reveal_animations**](https://github.com/Pranav-Singh-Devloper/arambh_clan_reveal_animations) |  | `HTML` | 4 days ago |
 | [**nexus-project**](https://github.com/Pranav-Singh-Devloper/nexus-project) | Research agent → cited market report → LinkedIn post, end to end | `JavaScript` | 19 days ago |
-| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 24 days ago |
+| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 25 days ago |
 <!--RECENT:END-->
 
 ## Contribution skyline
@@ -236,7 +236,7 @@ known_limitations:
   - rebuilds things from scratch to understand them
   - won't ship a README without a benchmark table
 powered_by:    open source  # so I give back upstream
-last_trained:  2026-11-28  # refreshed daily by a GitHub Action
+last_trained:  2026-11-29  # refreshed daily by a GitHub Action
 ```
 <!--CARD:END-->
 
