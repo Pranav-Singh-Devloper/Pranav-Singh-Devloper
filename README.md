@@ -137,10 +137,10 @@ BPE, byte-level BPE and WordPiece written from scratch in pure Python with zero 
 | repo | what | lang | pushed |
 |:--|:--|:--|:--|
 | [**task_manager**](https://github.com/Pranav-Singh-Devloper/task_manager) |  | `TypeScript` | today |
-| [**flaglens**](https://github.com/Pranav-Singh-Devloper/flaglens) | See, test and trust self-hosted Flagsmith flags in VS Code: greys out code that can't r… | `TypeScript` | 3 days ago |
-| [**arambh_clan_reveal_animations**](https://github.com/Pranav-Singh-Devloper/arambh_clan_reveal_animations) |  | `HTML` | 6 days ago |
-| [**nexus-project**](https://github.com/Pranav-Singh-Devloper/nexus-project) | Research agent → cited market report → LinkedIn post, end to end | `JavaScript` | 22 days ago |
-| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 27 days ago |
+| [**flaglens**](https://github.com/Pranav-Singh-Devloper/flaglens) | See, test and trust self-hosted Flagsmith flags in VS Code: greys out code that can't r… | `TypeScript` | 5 days ago |
+| [**arambh_clan_reveal_animations**](https://github.com/Pranav-Singh-Devloper/arambh_clan_reveal_animations) |  | `HTML` | 8 days ago |
+| [**nexus-project**](https://github.com/Pranav-Singh-Devloper/nexus-project) | Research agent → cited market report → LinkedIn post, end to end | `JavaScript` | 23 days ago |
+| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 28 days ago |
 <!--RECENT:END-->
 
 ## Contribution skyline
@@ -226,7 +226,7 @@ languages:     [python, typescript, c++, sql]
 intended_use:  reading, fixing and building open-source AI/ML
 evals:
   public_repos:             44
-  contributions_last_12mo:  1116
+  contributions_last_12mo:  1117
   leetcode_contest_rating:  1406
   leetcode_solved:          57
   codeforces_max_rating:    1079
@@ -236,7 +236,7 @@ known_limitations:
   - rebuilds things from scratch to understand them
   - won't ship a README without a benchmark table
 powered_by:    open source  # so I give back upstream
-last_trained:  2026-12-01  # refreshed daily by a GitHub Action
+last_trained:  2026-12-02  # refreshed daily by a GitHub Action
 ```
 <!--CARD:END-->
 
