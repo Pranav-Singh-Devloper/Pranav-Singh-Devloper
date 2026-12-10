@@ -38,12 +38,12 @@ $$\theta^{\ast}_{\text{pranav}} = \arg\min_{\theta}\ \mathbb{E}_{x\sim\text{open
 | <img src="https://github.com/Apicurio.png?size=40" width="20" height="20" alt="Apicurio"> | [Apicurio/apicurio-registry](https://github.com/Apicurio/apicurio-registry) <sub>★ 968</sub> | [fix(rest): reject unsupported orderby values in contract search](https://github.com/Apicurio/apicurio-registry/pull/11527) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
 | <img src="https://github.com/Flagsmith.png?size=40" width="20" height="20" alt="Flagsmith"> | [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) <sub>★ 10.6k</sub> | [fix(Features): Allow partial updates of segment overrides via the feature states API](https://github.com/Flagsmith/flagsmith/pull/9123) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
 | <img src="https://github.com/kunaldevsahu.png?size=40" width="20" height="20" alt="kunaldevsahu"> | [kunaldevsahu/mips-single-cycle-processor](https://github.com/kunaldevsahu/mips-single-cycle-processor) <sub>★ 0</sub> | [Program counter, branch/jump logic, muxes and test programs](https://github.com/kunaldevsahu/mips-single-cycle-processor/pull/2) | 🟣&nbsp;merged | Nov 2026 |
-| <img src="https://github.com/crewAIInc.png?size=40" width="20" height="20" alt="crewAIInc"> | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) <sub>★ 61.6k</sub> | [fix(cli): read and write .env as UTF-8](https://github.com/crewAIInc/crewAI/pull/9445) | 🟣&nbsp;merged | Nov 2026 |
+| <img src="https://github.com/crewAIInc.png?size=40" width="20" height="20" alt="crewAIInc"> | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) <sub>★ 61.7k</sub> | [fix(cli): read and write .env as UTF-8](https://github.com/crewAIInc/crewAI/pull/9445) | 🟣&nbsp;merged | Nov 2026 |
 | <img src="https://github.com/JdeRobot.png?size=40" width="20" height="20" alt="JdeRobot"> | [JdeRobot/RoboticsAcademy](https://github.com/JdeRobot/RoboticsAcademy) <sub>★ 523</sub> | [Show the real reason when an exercise can't be opened](https://github.com/JdeRobot/RoboticsAcademy/pull/4111) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
 | <img src="https://github.com/JdeRobot.png?size=40" width="20" height="20" alt="JdeRobot"> | [JdeRobot/RoboticsApplicationManager](https://github.com/JdeRobot/RoboticsApplicationManager) <sub>★ 13</sub> | [Send user code stderr to the exercise console](https://github.com/JdeRobot/RoboticsApplicationManager/pull/307) | 🟣&nbsp;merged | Nov 2026 |
 | <img src="https://github.com/JdeRobot.png?size=40" width="20" height="20" alt="JdeRobot"> | [JdeRobot/RoboticsAcademy](https://github.com/JdeRobot/RoboticsAcademy) <sub>★ 523</sub> | [Only send GUI messages once the websocket is connected](https://github.com/JdeRobot/RoboticsAcademy/pull/4101) | 🟣&nbsp;merged | Nov 2026 |
 | <img src="https://github.com/Apicurio.png?size=40" width="20" height="20" alt="Apicurio"> | [Apicurio/apicurio-registry](https://github.com/Apicurio/apicurio-registry) <sub>★ 968</sub> | [fix(rest): normalize pagination parameters in v3 groups endpoints](https://github.com/Apicurio/apicurio-registry/pull/10854) | 🟣&nbsp;merged | Nov 2026 |
-| <img src="https://github.com/crewAIInc.png?size=40" width="20" height="20" alt="crewAIInc"> | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) <sub>★ 61.6k</sub> | [fix(tools): let DirectoryReadTool list its declared directory outside cwd](https://github.com/crewAIInc/crewAI/pull/9072) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
+| <img src="https://github.com/crewAIInc.png?size=40" width="20" height="20" alt="crewAIInc"> | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) <sub>★ 61.7k</sub> | [fix(tools): let DirectoryReadTool list its declared directory outside cwd](https://github.com/crewAIInc/crewAI/pull/9072) | 🟢&nbsp;in&nbsp;review | Nov 2026 |
 | <img src="https://github.com/JdeRobot.png?size=40" width="20" height="20" alt="JdeRobot"> | [JdeRobot/RoboticsAcademy](https://github.com/JdeRobot/RoboticsAcademy) <sub>★ 523</sub> | [Use model_path_func in DL exercise example code](https://github.com/JdeRobot/RoboticsAcademy/pull/4097) | 🟣&nbsp;merged | Nov 2026 |
 <!--UPSTREAM:END-->
 
@@ -136,11 +136,11 @@ BPE, byte-level BPE and WordPiece written from scratch in pure Python with zero 
 <!--RECENT:START-->
 | repo | what | lang | pushed |
 |:--|:--|:--|:--|
-| [**task_manager**](https://github.com/Pranav-Singh-Devloper/task_manager) |  | `TypeScript` | 3 days ago |
-| [**flaglens**](https://github.com/Pranav-Singh-Devloper/flaglens) | See, test and trust self-hosted Flagsmith flags in VS Code: greys out code that can't r… | `TypeScript` | 11 days ago |
-| [**arambh_clan_reveal_animations**](https://github.com/Pranav-Singh-Devloper/arambh_clan_reveal_animations) |  | `HTML` | 14 days ago |
-| [**nexus-project**](https://github.com/Pranav-Singh-Devloper/nexus-project) | Research agent → cited market report → LinkedIn post, end to end | `JavaScript` | 30 days ago |
-| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 35 days ago |
+| [**task_manager**](https://github.com/Pranav-Singh-Devloper/task_manager) |  | `TypeScript` | 4 days ago |
+| [**flaglens**](https://github.com/Pranav-Singh-Devloper/flaglens) | See, test and trust self-hosted Flagsmith flags in VS Code: greys out code that can't r… | `TypeScript` | 12 days ago |
+| [**arambh_clan_reveal_animations**](https://github.com/Pranav-Singh-Devloper/arambh_clan_reveal_animations) |  | `HTML` | 15 days ago |
+| [**nexus-project**](https://github.com/Pranav-Singh-Devloper/nexus-project) | Research agent → cited market report → LinkedIn post, end to end | `JavaScript` | 31 days ago |
+| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 36 days ago |
 <!--RECENT:END-->
 
 ## Contribution skyline
@@ -236,7 +236,7 @@ known_limitations:
   - rebuilds things from scratch to understand them
   - won't ship a README without a benchmark table
 powered_by:    open source  # so I give back upstream
-last_trained:  2026-12-09  # refreshed daily by a GitHub Action
+last_trained:  2026-12-10  # refreshed daily by a GitHub Action
 ```
 <!--CARD:END-->
 
