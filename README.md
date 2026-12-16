@@ -139,8 +139,8 @@ BPE, byte-level BPE and WordPiece written from scratch in pure Python with zero 
 | [**task_manager**](https://github.com/Pranav-Singh-Devloper/task_manager) |  | `TypeScript` | 10 days ago |
 | [**flaglens**](https://github.com/Pranav-Singh-Devloper/flaglens) | See, test and trust self-hosted Flagsmith flags in VS Code: greys out code that can't r… | `TypeScript` | 18 days ago |
 | [**arambh_clan_reveal_animations**](https://github.com/Pranav-Singh-Devloper/arambh_clan_reveal_animations) |  | `HTML` | 21 days ago |
-| [**nexus-project**](https://github.com/Pranav-Singh-Devloper/nexus-project) | Research agent → cited market report → LinkedIn post, end to end | `JavaScript` | 36 days ago |
-| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 41 days ago |
+| [**nexus-project**](https://github.com/Pranav-Singh-Devloper/nexus-project) | Research agent → cited market report → LinkedIn post, end to end | `JavaScript` | 37 days ago |
+| [**the-daily-algorithm**](https://github.com/Pranav-Singh-Devloper/the-daily-algorithm) | The Daily Algorithm — newspaper-editorial AI/ML portfolio of Pranav Singh | `JavaScript` | 42 days ago |
 <!--RECENT:END-->
 
 ## Contribution skyline
@@ -236,7 +236,7 @@ known_limitations:
   - rebuilds things from scratch to understand them
   - won't ship a README without a benchmark table
 powered_by:    open source  # so I give back upstream
-last_trained:  2026-12-15  # refreshed daily by a GitHub Action
+last_trained:  2026-12-16  # refreshed daily by a GitHub Action
 ```
 <!--CARD:END-->
 
